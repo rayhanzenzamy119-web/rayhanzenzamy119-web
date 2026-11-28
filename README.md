@@ -23,6 +23,14 @@ I enjoy building digital projects, learning new technologies and improving my de
 
 ---
 
+---
+
+## 📊 GitHub Statistics
+
+![Rayhan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rayhanzenzamy119-web&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rayhanzenzamy119-web&layout=compact&theme=tokyonight&hide_border=true)
+
 ## 🚀 Featured Projects
 
 ### 🤖 CyberLab Bot
