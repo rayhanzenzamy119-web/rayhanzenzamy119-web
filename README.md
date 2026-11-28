@@ -1,16 +1,64 @@
-## Hi there 👋
+# 👋 Hi, I'm Rayhan
 
-<!--
-**rayhanzenzamy119-web/rayhanzenzamy119-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | JavaScript & Python
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Rayhan, a developer passionate about programming, web development, Discord bot development and modern technologies.
+
+I enjoy building digital projects, learning new technologies and improving my development skills.
+
+---
+
+## 💻 Technical Skills
+
+| Technology | Level |
+|---|---|
+| JavaScript | Intermediate |
+| Python | Intermediate |
+| HTML | Intermediate |
+| CSS | Intermediate |
+| Discord.js | Intermediate |
+| Git / GitHub | Beginner |
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 CyberLab Bot
+A multifunctional Discord bot designed to improve server management and member experience.
+
+**Status:** Functional – In Development
+
+### 💻 DevCore
+An international community project focused on development, programming and technology.
+
+**Status:** In Development
+
+### 🌐 Rayhan Portfolio
+My personal developer portfolio showcasing my skills, identity and projects.
+
+**Status:** Published
+
+[Visit my portfolio](https://rayhanzenzamy119-web.github.io/rayhan-portfolio/)
+
+---
+
+## 🎯 Current Goals
+
+- Improve my JavaScript and Python skills.
+- Develop more advanced applications.
+- Improve my Git and GitHub workflow.
+- Build useful projects and contribute to the developer community.
+
+---
+
+## 📫 Contact
+
+**GitHub:** [@rayhanzenzamy119-web](https://github.com/rayhanzenzamy119-web)
+
+**Portfolio:** [rayhanzenzamy119-web.github.io/rayhan-portfolio](https://rayhanzenzamy119-web.github.io/rayhan-portfolio/)
+
+---
+
+*Always learning. Always building.* 💜
